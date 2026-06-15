@@ -1,0 +1,60 @@
+:root {
+
+  --cream: #faf7f2;
+
+  --terracotta: #c96a4a;
+
+  --olive: #6b7a3d;
+
+  --emerald: #2e5e4e;
+
+  --gold: #d9b65b;
+
+  --dark: #2c2c2c;
+
+}
+
+body {
+
+  background: var(--cream);
+
+  color: var(--dark);
+
+  font-family: "Segoe UI", sans-serif;
+
+}
+
+.main-card {
+
+  background: white;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 15px 40px
+    rgba(0,0,0,.08);
+
+}
+
+.gradient-btn {
+
+  border: none;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--terracotta),
+      var(--emerald)
+    );
+
+}
+
+.gradient-btn:hover {
+
+  transform: translateY(-2px);
+
+  transition: .3s;
+}
+

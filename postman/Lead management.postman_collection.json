@@ -1,0 +1,204 @@
+{
+	"info": {
+		"_postman_id": "6a1054a7-9d7c-44b3-873e-37608481a7ad",
+		"name": "Lead management",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "19532653"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\":\"admin@gmail.com\",\n  \"password\":\"123456\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:5000/api/auth/login"
+					},
+					"response": []
+				},
+				{
+					"name": "Register",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\":\"Admin\",\n  \"email\":\"admin@gmail.com\",\n  \"password\":\"123456\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:5000/api/auth/register"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Leads",
+			"item": [
+				{
+					"name": "Create lead",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\":\"John Two\",\n  \"company\":\"Google\",\n  \"email\":\"john@gmail.com\",\n  \"phone\":\"9999999999\",\n  \"source\":\"Website\",\n  \"status\":\"New\",\n  \"notes\":\"Interested in demo\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:5000/api/leads"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Leads",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:5000/api/leads"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Specific Lead",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:5000/api/leads/6b9c2f36-ea34-4ce1-948e-807d6a0e4d0c"
+					},
+					"response": []
+				},
+				{
+					"name": "Update Specific Lead",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"JohnMC\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:5000/api/leads/6b9c2f36-ea34-4ce1-948e-807d6a0e4d0c"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Specific Lead",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": "http://localhost:5000/api/leads/ac4c69a8-b5c5-489d-82f3-6309333a2337"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "General",
+			"item": [
+				{
+					"name": "Dashboard",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmM2QxYjc3OS1kNDFkLTQwNDQtYjViZi1lOTZhMTY2ZjIxYjgiLCJpYXQiOjE3ODE1MzAwOTEsImV4cCI6MTc4MTYxNjQ5MX0.ECa9uIlBC_CdBgTG9ytMTCDpLaH-9_dJHznr5Mfa7NU"
+							}
+						},
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:5000/api/dashboard"
+					},
+					"response": []
+				},
+				{
+					"name": "Search API",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/leads?search=google",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"leads"
+							],
+							"query": [
+								{
+									"key": "search",
+									"value": "google"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
